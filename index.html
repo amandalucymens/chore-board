@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Chore board</title>
+<title>Star Day Board</title>
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#ffcb3d" id="theme">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Chore board">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Star Day">
 <link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
@@ -67,7 +67,7 @@ h1{font-size:clamp(60px,min(17vw,16vh),124px);line-height:.95;font-weight:800;le
 #gate input{width:100%;min-height:50px;padding:8px 14px;border:2px solid color-mix(in srgb,var(--ink) 45%,transparent);background:var(--card)}
 #gate .go{min-height:54px;font-size:20px}#g-note{color:light-dark(#b3172b,#ff9aa8);min-height:1.4em;margin-top:12px}#g-note.ok{color:light-dark(#1c6b3a,#8fe0ad)}
 </style>
-<section id="gate"><div><h2>Chore board</h2>
+<section id="gate"><div><h2>Star Day Board</h2>
 <div id="g-wait"><p>Opening the board…</p><button class="go" id="g-retry" hidden>Try again</button></div>
 <form id="g-in" hidden><p>A grown-up signs in once. This device stays signed in.</p><label>Email<input id="g-mail" type="email" autocomplete="username" inputmode="email" autocapitalize="none" required></label><label>Password<input id="g-pass" type="password" autocomplete="current-password" required></label><button class="go" id="g-go">Sign in</button><button type="button" class="line" id="g-forgot">Forgot password?</button></form>
 <form id="g-new" hidden><p>Who is this board for? The daily chores are filled in for you, and you can change them in settings.</p><label>First name<input id="g-name" maxlength="16" autocomplete="off" required></label><button class="go" id="g-make">Create the board</button></form>

@@ -1,6 +1,6 @@
 {
- "name": "Chore board",
- "short_name": "Chore board",
+ "name": "Star Day Board",
+ "short_name": "Star Day",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
